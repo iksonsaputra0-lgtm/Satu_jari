@@ -1,0 +1,2 @@
+# Satu_jari
+awareness 
